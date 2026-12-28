@@ -3,7 +3,7 @@
 **Computer Engineering @ Istanbul Technical University · Graduating June 2027**  
 **C# · Unity · Backend · Learning agentic AI**
 
-I'm a Computer Engineering student at ITU. I build gameplay systems with **C# and Unity** and web applications with **MERN stack**. I'm currently learning to build agentic AI applications with **ASP.NET Core, Semantic Kernel and MCP**.
+I'm a Computer Engineering student at ITU. I build gameplay systems with **C# and Unity** and web applications with the **MERN stack**. I'm currently learning to build agentic AI applications with **ASP.NET Core, Semantic Kernel and MCP**.
 
 ## Open-source contributions
 
