@@ -13,7 +13,8 @@ I'm a Computer Engineering student at ITU. I build gameplay systems with **C# an
 
 | Project | What to explore | Technologies |
 | --- | --- | --- |
-| [Matchtoria & Blastica](https://github.com/yalcinfu22/Matchtoria) | A match-3 and a blast game with domain-driven gameplay models. | C#, Unity 6, DOTween |
+| [Matchtoria](https://github.com/yalcinfu22/Matchtoria) | A match-3 game with a plain C# gameplay model kept separate from Unity | C#, Unity 6, DOTween |
+| [Blastica](https://github.com/yalcinfu22/Blastica) | A tile-blast puzzle game: frame-by-frame fall simulation with acceleration and bounce, chained explosions and combos, pooled views | C#, Unity 6, DOTween |
 | [Chatify](https://github.com/yalcinfu22/Chatify) | Real-time messaging, authentication and a repository-pattern backend | Node.js, Express, Socket.IO, MongoDB, React |
 | [Basic Computer](https://github.com/yalcinfu22/Basic-Computer) | A CPU implementation with an ALU, control unit, memory and simulation testbenches | Verilog |
 
